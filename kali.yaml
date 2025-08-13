@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  kali:
+    build: .
+    container_name: kali
+    stdin_open: true
+    tty: true
+    privileged: true
+    volumes:
+      - ./volume:/root
+    network_mode: host
+
